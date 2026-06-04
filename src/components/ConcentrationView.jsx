@@ -23,9 +23,12 @@ export default function ConcentrationView({ bare = false }) {
   const inner = (
     <>
       <div className="conc-summary">
-        <span className="badge badge--high" style={{ color: 'var(--sig-amber)', borderColor: 'rgba(224,168,78,0.25)', background: 'var(--sig-amber-bg)' }}>
-          Top 2 = {top2Pct}% of ARR
-        </span>
+        <div className="conc-header-row">
+          <span className="conc-title">Pareto / 80-20 View</span>
+          <span className="badge badge--high" style={{ color: 'var(--sig-amber)', borderColor: 'rgba(224,168,78,0.25)', background: 'var(--sig-amber-bg)' }}>
+            Top 2 = {top2Pct}% of ARR
+          </span>
+        </div>
       </div>
       <ResponsiveContainer width="100%" height={190}>
         <BarChart data={chartData} margin={{ top: 20, right: 8, left: 0, bottom: 0 }}>
